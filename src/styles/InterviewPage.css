@@ -1,0 +1,269 @@
+/* styles/InterviewPage.css */
+
+:root {
+	--brand-blue: #357ded;
+	--text: rgba(0, 0, 0, 0.88);
+	--muted: rgba(0, 0, 0, 0.7);
+	--border-soft: rgba(0, 0, 0, 0.1);
+	--border-card: rgba(0, 0, 0, 0.12);
+
+	--danger: #d64545;
+}
+
+.interviewRoot {
+	width: 100%;
+	padding: 16px 14px 18px;
+	box-sizing: border-box;
+	background: white;
+	font-family:
+		system-ui,
+		-apple-system,
+		Segoe UI,
+		Roboto,
+		sans-serif;
+	color: var(--text);
+}
+
+.interviewHeaderRow {
+	position: relative;
+	margin: 6px 0 14px;
+	min-height: 34px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.interviewHeaderLeft {
+	position: absolute;
+	left: 0;
+	top: 0;
+}
+
+.interviewHeaderRight {
+	position: absolute;
+	right: 0;
+	top: 0;
+}
+
+.interviewHeaderTimer {
+	text-align: center;
+	font-weight: 800;
+	font-size: 18px;
+	color: var(--brand-blue);
+	letter-spacing: 0.2px;
+	box-shadow: 0 0 10px #357ded36;
+	border-radius: 10px;
+	padding: 10px;
+}
+
+.interviewTitle {
+	margin: 6px 0 12px 0;
+	text-align: center;
+	font-weight: 700;
+	line-height: 1.2;
+	color: rgb(16, 16, 16);
+}
+
+.interviewCard {
+	border: 1px solid var(--border-card);
+	border-radius: 14px;
+	padding: 12px;
+	margin: 14px 0 16px;
+	background: white;
+}
+
+.interviewTopRow {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.interviewCardTitle {
+	font-weight: 800;
+	text-align: center;
+	width: 100%;
+}
+
+.interviewErrorBox {
+	margin-top: 10px;
+	font-size: 12px;
+	color: rgba(180, 0, 0, 0.9);
+}
+
+.interviewErrorStrong {
+	font-weight: 700;
+}
+
+.interviewErrorActions {
+	margin-top: 6px;
+}
+
+.interviewTranscriptBox {
+	margin-top: 12px;
+	height: 170px;
+	overflow-y: auto;
+	white-space: pre-wrap;
+	line-height: 1.45;
+	font-size: 13px;
+	padding: 10px;
+	border-radius: 12px;
+	border: 1px solid var(--border-soft);
+	background: white;
+}
+
+.interviewTranscriptPlaceholder {
+	opacity: 0.6;
+}
+
+.interviewInterim {
+	opacity: 0.55;
+}
+
+.interviewBtnSmall,
+.interviewBtnMed,
+.interviewEndBtn,
+.interviewDevBtn {
+	border: 1px solid var(--border-soft);
+	background: white;
+	color: var(--text);
+	cursor: pointer;
+	border-radius: 12px;
+	transition: 0.15s ease;
+}
+
+.interviewBtnSmall {
+	padding: 7px 10px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.interviewBtnSmall:hover,
+.interviewEndBtn:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+.interviewBtnSmall:active,
+.interviewEndBtn:active {
+	transform: translateY(0px);
+	box-shadow: none;
+}
+
+.interviewBtnSmall:disabled,
+.interviewEndBtn:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+	transform: none;
+	box-shadow: none;
+}
+
+.interviewHeaderLeft .interviewBtnSmall {
+	border-color: rgba(214, 69, 69, 0.35);
+	background: rgba(214, 69, 69, 0.06);
+	color: var(--danger);
+}
+
+.interviewTextarea {
+	margin-top: 12px;
+	width: 100%;
+	height: 190px;
+	overflow-y: auto;
+	white-space: pre-wrap;
+	line-height: 1.45;
+	font-size: 13px;
+	padding: 12px;
+	border-radius: 12px;
+	border: 1px solid var(--border-soft);
+	background: white;
+	resize: vertical;
+	outline: none;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.interviewTextarea:focus {
+	border-color: rgba(53, 125, 237, 0.45);
+	box-shadow: 0 0 0 3px rgba(53, 125, 237, 0.12);
+}
+
+.interviewChecklistGrid {
+	display: grid;
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.interviewSectionCard {
+	border: 1px solid var(--border-card);
+	border-radius: 14px;
+	padding: 12px;
+	background: white;
+}
+
+.interviewSectionTitle {
+	text-align: center;
+	color: var(--brand-blue);
+	font-weight: 500;
+	margin-bottom: 10px;
+	letter-spacing: 0.1px;
+	text-transform: uppercase;
+}
+
+.interviewSectionItems {
+	display: grid;
+	gap: 10px;
+}
+
+.interviewCheckItem {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+}
+
+.interviewCheckItem input {
+	margin-top: 2px;
+	accent-color: var(--brand-blue);
+}
+
+.interviewEndBtn {
+	margin-top: 16px;
+	width: 100%;
+	padding: 13px 12px;
+	border: none;
+	background: var(--brand-blue);
+	color: white;
+	font-weight: 800;
+	border-radius: 14px;
+	box-shadow: 0 10px 22px rgba(53, 125, 237, 0.18);
+}
+
+.interviewEndBtn:hover {
+	box-shadow: 0 12px 26px rgba(53, 125, 237, 0.24);
+}
+
+.interviewStatsLine {
+	margin-top: 12px;
+	padding: 10px;
+	border-radius: 12px;
+	border: 1px solid rgba(53, 125, 237, 0.22);
+	background: rgba(53, 125, 237, 0.06);
+	font-size: 12px;
+	color: rgba(0, 0, 0, 0.72);
+	text-align: center;
+}
+
+.interviewDevBtn {
+	margin-top: 12px;
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px dashed rgba(0, 0, 0, 0.18);
+	background: rgba(0, 0, 0, 0.02);
+	color: rgba(0, 0, 0, 0.72);
+	font-weight: 650;
+	opacity: 0.85;
+}
+
+.interviewDevBtn:hover {
+	opacity: 1;
+	background: rgba(0, 0, 0, 0.03);
+	transform: translateY(-1px);
+}

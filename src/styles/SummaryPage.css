@@ -1,0 +1,262 @@
+.summaryRoot {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+
+	height: 100%;
+	min-height: 100vh;
+	width: 100%;
+
+	box-sizing: border-box;
+	padding: 14px;
+
+	background: white;
+
+	font-family:
+		system-ui,
+		-apple-system,
+		Segoe UI,
+		Roboto,
+		sans-serif;
+}
+
+/* NEW: content wrapper controlling width */
+.summaryContent {
+	width: 85%;
+	max-width: 700px;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+}
+
+/* Header */
+.summaryHeader {
+	margin-bottom: 14px;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.summaryH1 {
+	font-weight: 800;
+	font-size: 20px;
+	line-height: 1.1;
+	text-align: center;
+}
+
+.summaryProblemTitle {
+	margin-top: 8px;
+	font-size: 13px;
+	opacity: 0.86;
+	text-align: center;
+	max-width: 100%;
+}
+
+/* Cards */
+.summaryCard {
+	width: 100%;
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	border-radius: 14px;
+	padding: 14px;
+	background: white;
+	box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+
+.summaryOverallCard {
+	position: relative;
+	overflow: hidden;
+	margin-bottom: 14px;
+}
+
+.summaryCardTitle {
+	font-weight: 600;
+}
+
+.summaryCardSub {
+	font-size: 13px;
+	opacity: 0.8;
+	margin-top: 6px;
+}
+
+.summaryOverallTop {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.summaryOverallMeta {
+	font-size: 12px;
+	opacity: 0.75;
+}
+
+.summaryOverallSignal {
+	font-size: 20px;
+	font-weight: 600;
+	margin-top: 8px;
+	line-height: 1.15;
+}
+
+.summaryOverallCounts {
+	font-size: 12px;
+	opacity: 0.78;
+	margin-top: 8px;
+}
+
+.summaryScoreBar {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 5px;
+}
+
+/* Details accordion */
+.summaryDetails {
+	width: 100%;
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	border-radius: 14px;
+	padding: 12px;
+	background: white;
+	box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+
+.summarySummary {
+	cursor: pointer;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	user-select: none;
+	font-weight: 600;
+	outline: none;
+}
+
+.summarySummaryRow {
+	justify-content: space-between;
+}
+
+.summarySummaryLeft {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+}
+
+.summarySummaryTitle {
+	font-weight: 600;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.summaryDetailsBody {
+	margin-top: 10px;
+	font-size: 13px;
+	opacity: 0.92;
+}
+
+.summaryList {
+	margin: 6px 0 0 8px;
+	padding-left: 16px;
+	text-align: left;
+}
+
+.summaryListItem {
+	margin: 4px 0;
+	text-align: left;
+}
+
+.summaryEmpty {
+	opacity: 0.7;
+	text-align: left;
+}
+
+/* Chevron */
+summary::-webkit-details-marker {
+	display: none;
+}
+
+.summaryChevron {
+	display: inline-block;
+	font-weight: 900;
+	line-height: 1;
+	opacity: 0.8;
+	transition: transform 120ms ease;
+	color: #357ded;
+}
+
+details[open] .summaryChevron {
+	transform: rotate(90deg);
+}
+
+/* score pill */
+.summaryPill {
+	font-weight: 900;
+	font-size: 12px;
+	padding: 6px 10px;
+	border-radius: 999px;
+	border: 1px solid rgba(53, 125, 237, 0.25);
+	background: rgba(53, 125, 237, 0.08);
+	color: rgba(0, 0, 0, 0.82);
+	white-space: nowrap;
+}
+
+/* Layout grids */
+.summaryGrid {
+	display: grid;
+	gap: 12px;
+	width: 100%;
+}
+
+.summaryGridTop {
+	margin-top: 14px;
+}
+
+/* Debug */
+.summaryPre {
+	font-size: 12px;
+	white-space: pre-wrap;
+	text-align: left;
+	margin-top: 10px;
+	opacity: 0.9;
+}
+
+/* Buttons */
+.summaryBtnPrimary {
+	margin-top: 16px;
+	width: 100%;
+	padding: 12px 12px;
+	border-radius: 14px;
+	cursor: pointer;
+	font-weight: 1000;
+	border: none;
+	background: #357ded;
+	color: white;
+	box-shadow: 0 6px 16px rgba(53, 125, 237, 0.18);
+}
+
+.summaryBtnLight {
+	margin-top: 10px;
+	padding: 10px 12px;
+	border-radius: 12px;
+	cursor: pointer;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	background: white;
+	font-weight: 900;
+}
+
+/* Error */
+.summaryErrorCard {
+	border: 1px solid rgba(255, 0, 0, 0.25);
+	background: rgba(255, 0, 0, 0.05);
+	border-radius: 14px;
+	padding: 12px;
+}
+
+.summaryErrorText {
+	margin-top: 6px;
+	font-size: 13px;
+}

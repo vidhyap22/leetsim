@@ -1,0 +1,29 @@
+{
+	"manifest_version": 3,
+	"version": "0.1.0",
+	"name": "LeetSIM",
+	"description": "Turn Leetcode practice into real interviews",
+
+	"background": {
+		"service_worker": "service-worker.js",
+		"type": "module"
+	},
+	"icons": { "16": "assets/logo.png" },
+
+	"action": {},
+	"side_panel": { "default_path": "index.html" },
+	"options_page": "options.html",
+
+	"permissions": ["scripting", "sidePanel", "tabs", "storage", "webRequest"],
+
+	"optional_permissions": ["audioCapture"],
+
+	"host_permissions": ["https://leetcode.com/*", "https://*.leetcode.com/*"],
+	"content_scripts": [
+		{
+			"matches": ["https://leetcode.com/*"],
+			"js": ["content.js"],
+			"run_at": "document_idle"
+		}
+	]
+}
